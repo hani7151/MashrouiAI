@@ -1,0 +1,566 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		370229C62F4BB07900B57DD0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376A35E22F4BAC85001878E3 /* ContentView.swift */; };
+		370229C72F4BB08600B57DD0 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376A35E32F4BACA8001878E3 /* Models.swift */; };
+		370229C82F4BB08C00B57DD0 /* AIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376A35E42F4BACBD001878E3 /* AIService.swift */; };
+		370229C92F4BB09100B57DD0 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376A35E52F4BACD3001878E3 /* OnboardingView.swift */; };
+		370229CA2F4BB09600B57DD0 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376A35E62F4BACE8001878E3 /* HomeView.swift */; };
+		370229CB2F4BB09A00B57DD0 /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376A35E72F4BACFE001878E3 /* ProjectsView.swift */; };
+		370229CC2F4BB0A000B57DD0 /* AICoachView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376A35E82F4BAD16001878E3 /* AICoachView.swift */; };
+		370229CD2F4BB0A500B57DD0 /* FinancialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376A35E92F4BAD51001878E3 /* FinancialView.swift */; };
+		370229CE2F4BB0AA00B57DD0 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376A35EA2F4BAD69001878E3 /* ProfileView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		376A35C62F4BAC04001878E3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 376A35AD2F4BAC02001878E3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 376A35B42F4BAC02001878E3;
+			remoteInfo = MashrouiAI;
+		};
+		376A35D02F4BAC04001878E3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 376A35AD2F4BAC02001878E3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 376A35B42F4BAC02001878E3;
+			remoteInfo = MashrouiAI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		376A35B52F4BAC02001878E3 /* MashrouiAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MashrouiAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		376A35C52F4BAC04001878E3 /* MashrouiAITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MashrouiAITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		376A35CF2F4BAC04001878E3 /* MashrouiAIUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MashrouiAIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		376A35E22F4BAC85001878E3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		376A35E32F4BACA8001878E3 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		376A35E42F4BACBD001878E3 /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIService.swift; sourceTree = "<group>"; };
+		376A35E52F4BACD3001878E3 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		376A35E62F4BACE8001878E3 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		376A35E72F4BACFE001878E3 /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
+		376A35E82F4BAD16001878E3 /* AICoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICoachView.swift; sourceTree = "<group>"; };
+		376A35E92F4BAD51001878E3 /* FinancialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinancialView.swift; sourceTree = "<group>"; };
+		376A35EA2F4BAD69001878E3 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		376A35B22F4BAC02001878E3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		376A35C22F4BAC04001878E3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		376A35CC2F4BAC04001878E3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		376A35AC2F4BAC02001878E3 = {
+			isa = PBXGroup;
+			children = (
+				376A35E22F4BAC85001878E3 /* ContentView.swift */,
+				376A35E32F4BACA8001878E3 /* Models.swift */,
+				376A35E42F4BACBD001878E3 /* AIService.swift */,
+				376A35E52F4BACD3001878E3 /* OnboardingView.swift */,
+				376A35E62F4BACE8001878E3 /* HomeView.swift */,
+				376A35E72F4BACFE001878E3 /* ProjectsView.swift */,
+				376A35E82F4BAD16001878E3 /* AICoachView.swift */,
+				376A35E92F4BAD51001878E3 /* FinancialView.swift */,
+				376A35EA2F4BAD69001878E3 /* ProfileView.swift */,
+				376A35B62F4BAC02001878E3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		376A35B62F4BAC02001878E3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				376A35B52F4BAC02001878E3 /* MashrouiAI.app */,
+				376A35C52F4BAC04001878E3 /* MashrouiAITests.xctest */,
+				376A35CF2F4BAC04001878E3 /* MashrouiAIUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		376A35B42F4BAC02001878E3 /* MashrouiAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 376A35D92F4BAC04001878E3 /* Build configuration list for PBXNativeTarget "MashrouiAI" */;
+			buildPhases = (
+				376A35B12F4BAC02001878E3 /* Sources */,
+				376A35B22F4BAC02001878E3 /* Frameworks */,
+				376A35B32F4BAC02001878E3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MashrouiAI;
+			packageProductDependencies = (
+			);
+			productName = MashrouiAI;
+			productReference = 376A35B52F4BAC02001878E3 /* MashrouiAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		376A35C42F4BAC04001878E3 /* MashrouiAITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 376A35DC2F4BAC04001878E3 /* Build configuration list for PBXNativeTarget "MashrouiAITests" */;
+			buildPhases = (
+				376A35C12F4BAC04001878E3 /* Sources */,
+				376A35C22F4BAC04001878E3 /* Frameworks */,
+				376A35C32F4BAC04001878E3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				376A35C72F4BAC04001878E3 /* PBXTargetDependency */,
+			);
+			name = MashrouiAITests;
+			packageProductDependencies = (
+			);
+			productName = MashrouiAITests;
+			productReference = 376A35C52F4BAC04001878E3 /* MashrouiAITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		376A35CE2F4BAC04001878E3 /* MashrouiAIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 376A35DF2F4BAC04001878E3 /* Build configuration list for PBXNativeTarget "MashrouiAIUITests" */;
+			buildPhases = (
+				376A35CB2F4BAC04001878E3 /* Sources */,
+				376A35CC2F4BAC04001878E3 /* Frameworks */,
+				376A35CD2F4BAC04001878E3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				376A35D12F4BAC04001878E3 /* PBXTargetDependency */,
+			);
+			name = MashrouiAIUITests;
+			packageProductDependencies = (
+			);
+			productName = MashrouiAIUITests;
+			productReference = 376A35CF2F4BAC04001878E3 /* MashrouiAIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		376A35AD2F4BAC02001878E3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					376A35B42F4BAC02001878E3 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					376A35C42F4BAC04001878E3 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 376A35B42F4BAC02001878E3;
+					};
+					376A35CE2F4BAC04001878E3 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 376A35B42F4BAC02001878E3;
+					};
+				};
+			};
+			buildConfigurationList = 376A35B02F4BAC02001878E3 /* Build configuration list for PBXProject "MashrouiAI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 376A35AC2F4BAC02001878E3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 376A35B62F4BAC02001878E3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				376A35B42F4BAC02001878E3 /* MashrouiAI */,
+				376A35C42F4BAC04001878E3 /* MashrouiAITests */,
+				376A35CE2F4BAC04001878E3 /* MashrouiAIUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		376A35B32F4BAC02001878E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		376A35C32F4BAC04001878E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		376A35CD2F4BAC04001878E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		376A35B12F4BAC02001878E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				370229CE2F4BB0AA00B57DD0 /* ProfileView.swift in Sources */,
+				370229CD2F4BB0A500B57DD0 /* FinancialView.swift in Sources */,
+				370229CC2F4BB0A000B57DD0 /* AICoachView.swift in Sources */,
+				370229CB2F4BB09A00B57DD0 /* ProjectsView.swift in Sources */,
+				370229CA2F4BB09600B57DD0 /* HomeView.swift in Sources */,
+				370229C92F4BB09100B57DD0 /* OnboardingView.swift in Sources */,
+				370229C82F4BB08C00B57DD0 /* AIService.swift in Sources */,
+				370229C72F4BB08600B57DD0 /* Models.swift in Sources */,
+				370229C62F4BB07900B57DD0 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		376A35C12F4BAC04001878E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		376A35CB2F4BAC04001878E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		376A35C72F4BAC04001878E3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 376A35B42F4BAC02001878E3 /* MashrouiAI */;
+			targetProxy = 376A35C62F4BAC04001878E3 /* PBXContainerItemProxy */;
+		};
+		376A35D12F4BAC04001878E3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 376A35B42F4BAC02001878E3 /* MashrouiAI */;
+			targetProxy = 376A35D02F4BAC04001878E3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		376A35D72F4BAC04001878E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		376A35D82F4BAC04001878E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		376A35DA2F4BAC04001878E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hani.MashrouiAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		376A35DB2F4BAC04001878E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hani.MashrouiAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		376A35DD2F4BAC04001878E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hani.MashrouiAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MashrouiAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MashrouiAI";
+			};
+			name = Debug;
+		};
+		376A35DE2F4BAC04001878E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hani.MashrouiAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MashrouiAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MashrouiAI";
+			};
+			name = Release;
+		};
+		376A35E02F4BAC04001878E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hani.MashrouiAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MashrouiAI;
+			};
+			name = Debug;
+		};
+		376A35E12F4BAC04001878E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hani.MashrouiAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MashrouiAI;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		376A35B02F4BAC02001878E3 /* Build configuration list for PBXProject "MashrouiAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				376A35D72F4BAC04001878E3 /* Debug */,
+				376A35D82F4BAC04001878E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		376A35D92F4BAC04001878E3 /* Build configuration list for PBXNativeTarget "MashrouiAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				376A35DA2F4BAC04001878E3 /* Debug */,
+				376A35DB2F4BAC04001878E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		376A35DC2F4BAC04001878E3 /* Build configuration list for PBXNativeTarget "MashrouiAITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				376A35DD2F4BAC04001878E3 /* Debug */,
+				376A35DE2F4BAC04001878E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		376A35DF2F4BAC04001878E3 /* Build configuration list for PBXNativeTarget "MashrouiAIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				376A35E02F4BAC04001878E3 /* Debug */,
+				376A35E12F4BAC04001878E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 376A35AD2F4BAC02001878E3 /* Project object */;
+}
